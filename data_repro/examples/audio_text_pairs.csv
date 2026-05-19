@@ -1,0 +1,4 @@
+audio_path,text,split
+data_repro/examples/test.wav,forest ambience with birds and wind,train
+data_repro/examples/test.wav,city traffic with cars and horns,val
+data_repro/examples/test.wav,calm piano background music,test

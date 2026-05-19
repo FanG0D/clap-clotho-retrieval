@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Environments and local config
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+env/
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large datasets and generated artifacts
+data_repro/clotho_v2/raw/
+data_repro/clotho_v2/audio/
+data_repro/clotho_v2/manifests/
+data_repro/webdataset/
+outputs_repro/
+
+# Model/checkpoint artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+
+# Large dataset/archive formats
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
+
+# Embedding and array dumps
+*.npz
+*.npy
+

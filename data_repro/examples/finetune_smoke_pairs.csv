@@ -1,0 +1,13 @@
+audio_path,text,split
+data_repro/examples/test.wav,a pure tone test sound,train
+data_repro/examples/test.wav,steady electronic beep,train
+data_repro/examples/test.wav,simple synthetic audio tone,train
+data_repro/examples/test.wav,short sine wave signal,train
+data_repro/examples/test.wav,clean single frequency sound,train
+data_repro/examples/test.wav,minimal generated waveform,train
+data_repro/examples/test.wav,synthetic audio sample,train
+data_repro/examples/test.wav,brief test tone recording,train
+data_repro/examples/test.wav,a tone used for testing,valid
+data_repro/examples/test.wav,electronic sine tone,valid
+data_repro/examples/test.wav,simple audio test signal,test
+data_repro/examples/test.wav,generated single tone,test
